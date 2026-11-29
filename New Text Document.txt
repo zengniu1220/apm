@@ -1,3 +1,1 @@
-continue — resume from Phase 1.3 through Phase 4. Two adjustments:
-1. Include the disk and CD-ROM FriendlyName masks inside apply_boot_mask.ps1 so they stay masked after reboot.
-2. Do NOT delete or disable the boot-start vmci.sys driver inside Windows (I will remove vmci0 and the virtual CD-ROM cleanly from the host .vmx file instead).
+https://mega.nz/file/RKdADArQ#EiAvezAZUUzIx2ttqOGh23-5aDhUpj7XgcBWDFtefHk
